@@ -11,7 +11,7 @@ nepārspēj, un tas ir skaidri aprakstīts failā `rezultati.md`.
 
 ## Kā palaist
 ```bash
-pip install -r requirements.txt
+pip install pandas scikit-learn
 python tirisana.py   # nolasa dati/DC_Fact_Telemetry.csv, izveido tirs.csv, izvada rindu skaitu pirms un pēc
 python modelis.py    # nolasa tirs.csv, apmāca modeli, izvada precizitāti blakus bāzes līnijai
 ```
