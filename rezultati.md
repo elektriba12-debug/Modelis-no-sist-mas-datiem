@@ -54,7 +54,6 @@ Tas to saka gandrīz katram serverim un nepamana 99 % trauksmju, tāpēc tā "na
 
 ## Pašvērtējums
 Izdevās izveidot pilnu ķēdi no neapstrādātiem datiem līdz modelim un godīgi noskaidrot, ka modelis bāzes līniju
-nepārspēj (0,580 pret 0,581), nevis meklēt veidu, kā skaitli "uzpuškot". Neizdevās atrast datus, kuros
+nepārspēj (0,580 pret 0,581). Neizdevās atrast datus, kuros
 pazīmes patiešām paskaidro trauksmes, un neesmu pārliecināts par datu izcelsmi, jo avots nepasaka, vai tie ir reāli.
-Nākamreiz sākumā pārbaudītu korelācijas un datu izcelsmi, pirms izvēlos mērķi, un izmēģinātu citu mērķi,
-piemēram, enerģijas patēriņu.
+Nākamreiz pirms modeļa veidošanas pārbaudītu, vai pazīmes vispār ir saistītas ar prognozējamo lielumu, un izvēlētos datus ar skaidrāku sakarību.
