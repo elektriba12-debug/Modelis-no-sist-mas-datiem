@@ -1,0 +1,6 @@
+Datu kopa: Data Center Infrastructure Telemetry (fails DC_Fact_Telemetry.csv)
+Lejupielādes saite (fails): https://raw.githubusercontent.com/wangui-data/infrastructure-performance-monitoring-analysis/main/data/DC_Fact_Telemetry.csv
+Repozitorijs: https://github.com/wangui-data/infrastructure-performance-monitoring-analysis
+Lejupielādes datums: 2026-12-09
+Licence: repozitorijā licences fails nav atrasts (licence nav norādīta).
+Piezīme: fails ir ielikts tieši tāds, kāds lejupielādēts, bez jebkādām izmaiņām.
